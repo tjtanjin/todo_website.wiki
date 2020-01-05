@@ -1,4 +1,24 @@
-# Todo Manager User Manual
+# Todo Manager User Guide
+## Content Page
+1. Users
+    * [Creating Account](#creating-account)
+    * [Logging in](#logging-in)
+    * [Updating Account](#updating-account)
+    * [Deleting Account](#deleting-account)
+2. Tasks
+    * [Overview](#overview)
+    * [Creating Task](#creating-task)
+    * [View Task Details](#view-task-details)
+    * [Updating Task](#updating-task)
+    * [Deleting Task](#deleting-task)
+    * [Completing Task](#completing-task)
+    * [Overdue Task](#overdue-task)
+    * [Searching Task](#searching-task)
+3. Admins
+    * [View User Details](#view-user-details)
+    * [View User Tasks](#view-user-tasks)
+    * [Updating User](#updating-user)
+    * [Deleting User](#deleting-user)
 ## Users
 ### Creating Account
 * Navigate to https://todo-manager.tjtanjin.com/signup which will bring up the page below:
@@ -26,7 +46,7 @@
 ### Overview
 * Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/dashboard.png|alt=dashboard page screenshot]]
-* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip.
+* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
 ### Creating Task
 * Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
@@ -39,7 +59,7 @@
 * Click on the info button beside the task you wish to view details under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/detailstask.png|alt=details task modal screenshot]]
 * Click on the close button to dismiss the modal.
-### Editing Task
+### Updating Task
 * Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
 * Click on the wrench button beside the task you wish to edit under the column "Actions/Tools". This will bring up the modal as shown below:
@@ -57,6 +77,8 @@
 * Click on the check button beside the task you wish to mark as complete under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/completetask.png|alt=complete task modal screenshot]]
 * Upon successful completion of your task, the priority of the completed task will be updated to "Completed".
+### Overdue Task
+Note that the app automatically tracks the deadline of your tasks and marks the priority of those not completed by the stipulated date as overdue. This will affect your task completion score that is reflected on your dashboard page.
 ### Searching Task
 * Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
@@ -78,13 +100,13 @@
 * Click on the tasks button beside the user you wish to view tasks under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/usertasks.png|alt=user tasks modal screenshot]]
 * Admins are allowed to view details, edit and delete the tasks of other users.
-### Editing Users
+### Updating User
 * Navigate to https://todo-manager.tjtanjin.com/users which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/users.png|alt=users page screenshot]]
 * Click on the wrench button beside the user you wish to edit under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/edituser.png|alt=edit user modal screenshot]]
 * Upon successful update to the user, the updated user information will be shown in the table on users page.
-### Deleting Users
+### Deleting User
 * Navigate to https://todo-manager.tjtanjin.com/users which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/users.png|alt=users page screenshot]]
 * Click on the cross button beside the user you wish to delete under the column "Actions/Tools". This will bring up the modal as shown below:
