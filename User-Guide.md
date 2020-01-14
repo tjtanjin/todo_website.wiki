@@ -1,4 +1,4 @@
-# Todo Manager User Guide
+# Todo Manager User Guide (Outdated New features yet to be included)
 ## Content Page
 1. Users
     * [Creating Account](#creating-account)
