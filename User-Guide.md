@@ -3,6 +3,7 @@
 1. Users
     * [Creating Account](#creating-account)
     * [Logging in](#logging-in)
+    * [Reset Password](#reset-password)
     * [Updating Account](#updating-account)
     * [Deleting Account](#deleting-account)
 2. Tasks
@@ -22,20 +23,34 @@
 ## Users
 ### Creating Account
 * Navigate to https://todo-manager.tjtanjin.com/signup which will bring up the page below:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup.png|alt=signup page screenshot]]
-* Enter your username, email and password to signup. You may receive error messages informing you of the input requirements. Upon successful signup, you will receive an email (check your spam box too!) that is as shown below:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/email.png|alt=welcome email screenshot]]
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup1.png|alt=signup page screenshot]]
+* Enter your username, email and password to signup. You may receive error messages informing you of the input requirements. Upon successful signup, you will be shown the popup below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup2.png|alt=signup page screenshot screenshot]]
+* At the same time, you will also receive a verification email (check your spam folder too!) that looks like this:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup3.png|alt=verification email screenshot]]
+* Click on the verify account button and upon successful verification, you will see the following page displayed:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup4.png|alt=signup page screenshot]]
+* If your verification token has expired, you can request for a new token by logging in and clicking on the resend verification link button when prompted as shown below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup5.png|alt=signup page screenshot]]
 ### Logging in
 * Navigate to https://todo-manager.tjtanjin.com/login which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/login.png|alt=login page screenshot]]
 * Enter your email and password to login. Upon successful login, you will be brought back to the homepage as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/welcome.png|alt=welcome page screenshot]]
+### Reset Password
+* Navigate to https://todo-manager.tjtanjin.com/forgotpassword which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/resetpassword1.png|alt=reset password screenshot]]
+* Enter your email and click on the send token button and a popup will show as below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/resetpassword2.png|alt=reset password screenshot]]
+* Check your email (check your spam folder too!) as shown below for the token and use it in the popup above to reset the password for your account.
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/resetpassword3.png|alt=token email screenshot]]
 ### Updating Account
 * Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
-* Click on the edit profile button which will bring up the modal as shown below:
+* Click on the edit profile button or change password button to bring up the respective modals below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/editprofile.png|alt=edit profile modal screenshot]]
-* Edit your information and confirm the changes by typing in your password. The same applies to changing your password.
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/changepassword.png|alt=change password modal screenshot]]
+* Edit your information and confirm the changes by typing in your password.
 ### Deleting Account
 * Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
