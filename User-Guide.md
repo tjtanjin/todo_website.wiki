@@ -24,6 +24,10 @@
     * [View User Tasks](#view-user-tasks)
     * [Updating User](#updating-user)
     * [Deleting User](#deleting-user)
+3. Others
+    * [Dashboard](#dashboard)
+    * [Chatbot](#chatbot)
+
 ## Users
 ### Creating Account
 * Navigate to https://todo-manager.tjtanjin.com/signup which will bring up the page below:
@@ -63,10 +67,6 @@
 * Confirm the deletion of your account by typing in your password. Upon account deletion, you will receive the farewell email below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/deleteprofile2.png|alt=farewell email screenshot]]
 ## Tasks
-### Overview
-* Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/dashboard.png|alt=dashboard page screenshot]]
-* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
 ### Creating Task
 * Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
@@ -141,7 +141,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 * If your telegram notifications are turned on, you will receive daily telegram reminders at 12am for your tasks expiring within the next 3 days. You will not receive any telegram message if none of your tasks are expiring within this 3 day period. Reminder telegram messages are as below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/remindertelegram.png|alt=reminder telegram message screenshot]]
 ## Admins
-`Due to the possibility of real emails being provided by users for signup email, the admin role will not be open to public as to protect user information. This part of the guide serves to demonstrate the role of an admin.`
+`Due to the possibility of real emails being provided by users for signup email, the admin role will not be open to public so as to protect user information. This part of the guide serves to demonstrate the role of an admin.`
 ### View User Details
 * Navigate to https://todo-manager.tjtanjin.com/users which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/users.png|alt=users page screenshot]]
@@ -166,3 +166,16 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 * Click on the cross button beside the user you wish to delete under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/deleteuser.png|alt=delete user modal screenshot]]
 * Upon successful deletion of the user, the user will be removed completely from the table on the users page.
+## Others
+### Dashboard
+* Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/dashboard.png|alt=dashboard page screenshot]]
+* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
+### Chatbot
+* To aid users with using our application, a helpful chatbot sits at the bottom right corner of every page to answer questions that users might have. Click on the chat bubble and you will see the chat below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/chatbot1.png|alt=chatbot screenshot]]
+* In many cases, the chatbot provides direct assistance to users by providing them with buttons to aid them with their issue. For example, the screenshot below depicts the forgot password scenario where the chatbot provides the user with the forget password button:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/chatbot2.png|alt=chatbot screenshot]]
+* Upon clicking the button, the page jumps to the relevant page:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/chatbot3.png|alt=chatbot screenshot]]
+* There are many more features within the bot, such as the entertain me option. Do check them out!
