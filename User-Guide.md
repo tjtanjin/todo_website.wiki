@@ -170,7 +170,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 ### Dashboard
 * Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/dashboard.png|alt=dashboard page screenshot]]
-* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. 
+* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. There are also numerous buttons to aid users with navigation from the dashboard.
 * Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
 * Notice messages and task completion messages change depending on your task categories and score, keep an eye out for them!
 ### Chatbot
