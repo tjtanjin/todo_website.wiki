@@ -124,7 +124,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 * Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
 * Click on the toggle button beside email reminders to turn your email reminders on or off:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/emailnotifications1.png|alt=email notifications screenshot]]
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/emailnotifications.png|alt=email notifications screenshot]]
 * If your email notifications are turned on, you will receive daily email reminders at 12am for your tasks expiring within the next 3 days. You will not receive any email if none of your tasks are expiring within this 3 day period. Reminder emails are as below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/reminderemail.png|alt=reminder email screenshot]]
 ### Telegram Reminder
