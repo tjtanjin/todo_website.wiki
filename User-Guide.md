@@ -153,7 +153,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/users.png|alt=users page screenshot]]
 * Click on the tasks button beside the user you wish to view tasks under the column "Actions/Tools". This will bring up the modal as shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/usertasks.png|alt=user tasks modal screenshot]]
-* Admins are allowed to view details, edit and delete the tasks of other users.
+* Admins are allowed to view details, edit, delete and download the tasks of other users. They can also download an excel file containing all users.
 ### Updating User
 * Navigate to https://todo-manager.tjtanjin.com/users which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/users.png|alt=users page screenshot]]
