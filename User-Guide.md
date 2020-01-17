@@ -1,4 +1,4 @@
-# Todo Manager User Guide (Outdated New features yet to be included)
+# Todo Manager User Guide
 ## Content Page
 1. Users
     * [Creating Account](#creating-account)
@@ -170,7 +170,9 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 ### Dashboard
 * Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/dashboard.png|alt=dashboard page screenshot]]
-* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
+* The dashboard provides an overview of information pertaining to your tasks. Mouse over the titles of the various cards on the dashboard to read a short explanation tooltip. 
+* Note that to ensure your dashboard is as personalised as possible, users should refrain from deleting completed or overdue tasks. This will impact your task completion score, task categories breakdown, notice message as well as statistics.
+* Notice messages and task completion messages change depending on your task categories and score, keep an eye out for them!
 ### Chatbot
 * To aid users with using our application, a helpful chatbot sits at the bottom right corner of every page to answer questions that users might have. Click on the chat bubble and you will see the chat below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/chatbot1.png|alt=chatbot screenshot]]
