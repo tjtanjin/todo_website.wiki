@@ -15,6 +15,10 @@
     * [Completing Task](#completing-task)
     * [Overdue Task](#overdue-task)
     * [Searching Task](#searching-task)
+    * [Sorting Task](#sorting-task)
+    * [Downloading Task](#downloading-task)
+    * [Email Reminder](#email-reminder)
+    * [Telegram Reminder](#telegram-reminder)
 3. Admins
     * [View User Details](#view-user-details)
     * [View User Tasks](#view-user-tasks)
@@ -55,8 +59,9 @@
 * Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
 * Click on the delete user button which will bring up the modal as shown below:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/deleteprofile.png|alt=delete profile modal screenshot]]
-* Confirm the deletion of your account by typing in your password.
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/deleteprofile1.png|alt=delete profile modal screenshot]]
+* Confirm the deletion of your account by typing in your password. Upon account deletion, you will receive the farewell email below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/deleteprofile2.png|alt=farewell email screenshot]]
 ## Tasks
 ### Overview
 * Navigate to https://todo-manager.tjtanjin.com/dashboard which will bring up the page below:
@@ -93,7 +98,9 @@
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/completetask.png|alt=complete task modal screenshot]]
 * Upon successful completion of your task, the priority of the completed task will be updated to "Completed".
 ### Overdue Task
-Note that the app automatically tracks the deadline of your tasks and marks the priority of those not completed by the stipulated date as overdue. This will affect your task completion score that is reflected on your dashboard page.
+Note that the app automatically tracks the deadline of your tasks and marks the priority of those not completed by the stipulated date as overdue. An example of overdue tasks is as shown below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/overdue.png|alt=overdue tasks screenshot]]
+* This will affect your task completion score that is reflected on your dashboard page.
 ### Searching Task
 * Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
@@ -101,6 +108,38 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/searchtask1.png|alt=search task screenshot]]
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/searchtask2.png|alt=search task screenshot]]
 * The table will update automatically based on your search inputs.
+### Sorting Task
+* Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
+* Click on the sort button beside the headers (task name, priority and deadline) to sort your tasks accordingly. In the screenshot below, the tasks are sorted by priority:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/sorttask.png|alt=sort task screenshot]]
+* The table will update automatically when you click the sort button.
+### Downloading Task
+* Navigate to https://todo-manager.tjtanjin.com/tasks which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/tasks.png|alt=tasks page screenshot]]
+* Click on the download task button at the bottom of the page to download your tasks into an excel file as shown in the screenshots below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/downloadtask.png|alt=download task screenshot]]
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/excel.png|alt=excel task screenshot]]
+### Email Reminder
+* Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
+* Click on the toggle button beside email reminders to turn your email reminders on or off:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/emailnotifications1.png|alt=email notifications screenshot]]
+* If your email notifications are turned on, you will receive daily email reminders at 12am for your tasks expiring within the next 3 days. You will not receive any email if none of your tasks are expiring within this 3 day period. Reminder emails are as below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/reminderemail.png|alt=reminder email screenshot]]
+### Telegram Reminder
+* Navigate to https://todo-manager.tjtanjin.com/profile which will bring up the page below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/profile.png|alt=profile page screenshot]]
+* By default, the toggle button for telegram reminders is disabled as seen below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications1.png|alt=telegram notifications screenshot]]
+* To enable it, you need to link your todo manager account with your telegram account. Click on the telegram handle button and you will be shown the popup below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications2.png|alt=telegram notifications screenshot]]
+* Enter your telegram handle, save it, then go to our telegram bot (@todomanager_bot) and send the command /link <email>. An example of this step is shown below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications3.png|alt=telegram notifications screenshot]]
+* Upon linking your accounts, you can go back to profile page and turn on telegram notifications reminder:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications4.png|alt=telegram notifications screenshot]]
+* If your telegram notifications are turned on, you will receive daily telegram reminders at 12am for your tasks expiring within the next 3 days. You will not receive any telegram message if none of your tasks are expiring within this 3 day period. Reminder telegram messages are as below:
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/remindertelegram.png|alt=reminder telegram message screenshot]]
 ## Admins
 `Due to the possibility of real emails being provided by users for signup email, the admin role will not be open to public as to protect user information. This part of the guide serves to demonstrate the role of an admin.`
 ### View User Details
