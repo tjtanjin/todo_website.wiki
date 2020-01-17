@@ -138,6 +138,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications3.png|alt=telegram notifications screenshot]]
 * Upon linking your accounts, you can go back to profile page and turn on telegram notifications reminder:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications4.png|alt=telegram notifications screenshot]]
+* Note that if you change your telegram handle through your profile, your account will be automatically unlinked and you will need to re-link your account on telegram again.
 * If your telegram notifications are turned on, you will receive daily telegram reminders at 12am for your tasks expiring within the next 3 days. You will not receive any telegram message if none of your tasks are expiring within this 3 day period. Reminder telegram messages are as below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/remindertelegram.png|alt=reminder telegram message screenshot]]
 ## Admins
