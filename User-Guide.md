@@ -7,7 +7,6 @@
     * [Updating Account](#updating-account)
     * [Deleting Account](#deleting-account)
 2. Tasks
-    * [Overview](#overview)
     * [Creating Task](#creating-task)
     * [View Task Details](#view-task-details)
     * [Updating Task](#updating-task)
