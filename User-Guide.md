@@ -133,7 +133,7 @@ Note that the app automatically tracks the deadline of your tasks and marks the 
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications1.png|alt=telegram notifications screenshot]]
 * To enable it, you need to link your todo manager account with your telegram account. Click on the telegram handle button and you will be shown the popup below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications2.png|alt=telegram notifications screenshot]]
-* Enter your telegram handle, save it, then go to our telegram bot (@todomanager_bot) and send the command /link <email>. An example of this step is shown below:
+* Enter your telegram handle, save it, then go to our telegram bot [(@todomanager_bot)](https://t.me/todomanager_bot) and send the command /link **_your_email_**. An example of this step is shown below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications3.png|alt=telegram notifications screenshot]]
 * Upon linking your accounts, you can go back to profile page and turn on telegram notifications reminder:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/telegramnotifications4.png|alt=telegram notifications screenshot]]
