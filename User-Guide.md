@@ -35,7 +35,7 @@
 * Enter your username, email and password to signup. You may receive error messages informing you of the input requirements. Upon successful signup, you will be shown the popup below:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup2.png|alt=signup page screenshot screenshot]]
 * At the same time, you will also receive a verification email (check your spam folder too!) that looks like this:
-[[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup3.png|alt=verification email screenshot]]
+[[https://github.com/tjtanjin/todo_website/blob/master/public/images/email.png|alt=verification email screenshot]]
 * Click on the verify account button and upon successful verification, you will see the following page displayed:
 [[https://github.com/tjtanjin/todo_website/blob/master/public/images/signup4.png|alt=signup page screenshot]]
 * If your verification token has expired, you can request for a new token by logging in and clicking on the resend verification link button when prompted as shown below:
